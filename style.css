@@ -1,0 +1,124 @@
+/* InAmigos Foundation – awareness page | basic HTML + CSS */
+:root{
+  --ink:#0f2d33;
+  --ink-soft:#3f5a60;
+  --gold:#f4b000;
+  --mist:#f1f6f5;
+  --white:#ffffff;
+  --line:#d5e2e0;
+  --sewa:#d9701a;
+  --bachpan:#2a6fdb;
+  --jeev:#8a5a2b;
+  --udaan:#a23b72;
+  --prakriti:#2f7d5a;
+  --vikas:#0e7c86;
+  --head:"Bricolage Grotesque","Trebuchet MS",Arial,sans-serif;
+  --body:"Source Sans 3","Segoe UI",Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);font-size:1.0625rem;line-height:1.65;color:var(--ink);background:var(--white)}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{width:min(1120px,92%);margin-inline:auto}
+h1,h2,h3{font-family:var(--head);line-height:1.15;letter-spacing:-0.01em}
+h2{font-size:clamp(1.75rem,3.4vw,2.5rem);margin-bottom:.6rem}
+.lead{max-width:60ch;color:var(--ink-soft);font-size:1.15rem}
+section{padding:5rem 0}
+
+/* header */
+.site-header{background:var(--ink);color:var(--white);position:sticky;top:0;z-index:10}
+.site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.9rem 0}
+.brand{font-family:var(--head);font-size:1.35rem;font-weight:700;text-decoration:none}
+.brand span{font-weight:400;color:var(--gold);margin-left:.35rem}
+.site-header nav{display:flex;gap:1.5rem;align-items:center}
+.site-header nav a{text-decoration:none;font-size:.98rem}
+.site-header nav a:hover{color:var(--gold)}
+
+/* buttons */
+.btn{display:inline-block;padding:.85rem 1.6rem;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;transition:background .2s,color .2s}
+.btn-gold{background:var(--gold);color:var(--ink)}
+.btn-gold:hover{background:#ffc933}
+.btn-line{border-color:var(--ink);color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:var(--white)}
+.btn-light{border-color:var(--white);color:var(--white)}
+.btn-light:hover{background:var(--white);color:var(--ink)}
+.site-header .btn{padding:.5rem 1.2rem}
+
+/* hero */
+.hero{background:var(--mist);padding:4.5rem 0 5rem}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:3.5rem;align-items:center}
+.hero h1{font-size:clamp(2.4rem,5.4vw,4rem);font-weight:800;margin-bottom:1.2rem}
+.hero p{max-width:52ch;color:var(--ink-soft);font-size:1.2rem;margin-bottom:2rem}
+.hero-actions{display:flex;gap:1rem;flex-wrap:wrap}
+.hero-photo{position:relative}
+.hero-photo img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px 90px 6px 6px;background:var(--line)}
+.hero-photo .tag{position:absolute;left:-1rem;bottom:1.5rem;background:var(--gold);color:var(--ink);padding:.6rem 1rem;font-weight:700;font-family:var(--head);border-radius:4px}
+
+/* about */
+.about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:center}
+.about img{width:100%;aspect-ratio:5/4;object-fit:cover;border-radius:6px;background:var(--line)}
+.about p+p{margin-top:1rem}
+.facts{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.5rem;list-style:none}
+.facts li{border:1px solid var(--line);background:var(--mist);padding:.35rem .9rem;border-radius:999px;font-size:.95rem}
+
+/* causes */
+.causes{background:var(--ink);color:var(--white)}
+.causes .lead{color:#b9cfd2}
+.cause-list{margin-top:2.5rem;display:grid;grid-template-columns:repeat(2,1fr);gap:1.25rem}
+.cause{background:#16414a;border-left:8px solid var(--c);padding:1.5rem 1.6rem;border-radius:0 6px 6px 0}
+.cause small{display:block;color:#b9cfd2;font-size:.95rem}
+.cause h3{font-size:1.5rem;margin:.15rem 0 .5rem}
+.cause p{color:#e3eeee}
+.sewa{--c:var(--sewa)}.bachpan{--c:var(--bachpan)}.jeev{--c:#c58a4d}.udaan{--c:#d65d9c}.prakriti{--c:#4fb583}.vikas{--c:#2cb5c0}
+
+/* impact */
+.impact-grid{margin-top:2.5rem;display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.impact-card{border-top:4px solid var(--gold);padding-top:1rem}
+.impact-card strong{display:block;font-family:var(--head);font-size:2.6rem;line-height:1.1}
+.impact-card span{color:var(--ink-soft)}
+.purpose{margin-top:3rem;background:var(--mist);padding:2rem;border-radius:6px}
+.purpose h3{font-size:1.4rem;margin-bottom:.8rem}
+.purpose ul{padding-left:1.2rem;display:grid;gap:.5rem}
+
+/* events */
+.events{background:var(--mist)}
+.event-list{margin-top:2.5rem;display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.event{background:var(--white);padding:1.5rem;border-radius:6px;border:1px solid var(--line)}
+.event time{font-weight:700;color:var(--vikas)}
+.event h3{font-size:1.25rem;margin:.3rem 0 .2rem}
+.event .place{font-size:.95rem;color:var(--ink-soft);margin-bottom:.7rem}
+
+/* gallery */
+.gallery-grid{margin-top:2.5rem;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.gallery-grid figure{position:relative;overflow:hidden;border-radius:6px;background:var(--line)}
+.gallery-grid img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.gallery-grid figcaption{position:absolute;inset:auto 0 0 0;padding:2rem .9rem .8rem;color:var(--white);font-size:.95rem;background:linear-gradient(transparent,rgba(15,45,51,.9))}
+
+/* call to action */
+.cta{background:var(--gold);text-align:center}
+.cta h2{font-size:clamp(2rem,4.5vw,3.2rem)}
+.cta p{max-width:56ch;margin:0 auto 2rem;font-size:1.15rem}
+.cta-actions{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+.cta .btn-dark{background:var(--ink);color:var(--white)}
+.cta .btn-dark:hover{background:#16414a}
+
+/* footer */
+footer{background:var(--ink);color:#d6e4e5;padding:3.5rem 0 2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2.5rem}
+footer h3{color:var(--white);font-size:1.1rem;margin-bottom:.7rem}
+footer p,footer li{font-size:.98rem}
+footer ul{list-style:none;display:grid;gap:.35rem}
+footer a:hover{color:var(--gold)}
+.copy{margin-top:2.5rem;padding-top:1.2rem;border-top:1px solid #2b5560;font-size:.9rem;color:#9fb8bb}
+
+/* responsive */
+@media(max-width:900px){
+  section{padding:3.5rem 0}
+  .hero .wrap,.about .wrap,.cause-list,.impact-grid,.event-list,.foot-grid{grid-template-columns:1fr}
+  .gallery-grid{grid-template-columns:repeat(2,1fr)}
+  .site-header nav a:not(.btn){display:none}
+  .hero-photo .tag{left:.8rem}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
